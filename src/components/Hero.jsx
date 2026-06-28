@@ -40,7 +40,7 @@ function Hero() {
         <div className="hero-social">
           <a href="#"><FaGithub /></a>
           <a href="#"><FaLinkedin /></a>
-          <a href="#"><FaInstagram /></a>
+          {/* <a href="#"><FaInstagram /></a> */}
         </div>
       </div>
 
